@@ -1,0 +1,13 @@
+[2025-11-18 22:08:13] [NORMAL] 42°C — OK
+[2025-11-18 22:08:13] [NORMAL] 50°C — OK
+[2025-11-18 22:08:13] [ALERTA] 55°C — ALERTA: Temperatura acima do ideal
+[2025-11-18 22:08:13] [ALERTA] 61°C — ALERTA: Temperatura acima do ideal
+[2025-11-18 22:08:13] [CRITICO] 72°C — CRÍTICO: Risco de superaquecimento
+[2025-11-18 22:08:13] [CRITICO] 78°C — CRÍTICO: Risco de superaquecimento
+[2025-11-18 22:08:13] [CRITICO] 83°C — CRÍTICO: Risco de superaquecimento
+[2025-11-18 22:08:13] [NORMAL] 47°C — OK
+[2025-11-18 22:08:13] [ALERTA] 52°C — ALERTA: Temperatura acima do ideal
+[2025-11-18 22:08:13] [EMERGENCIA] 89°C — EMERGÊNCIA: SUPER AQUECIMENTO! Ação imediata necessária!
+[2025-11-18 22:08:13] [NORMAL] 34°C — OK
+[2025-11-18 22:08:13] [ALERTA] 65°C — ALERTA: Temperatura acima do ideal
+[2025-11-18 22:08:13] [CRITICO] 80°C — CRÍTICO: Risco de superaquecimento

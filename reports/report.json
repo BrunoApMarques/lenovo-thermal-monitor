@@ -1,0 +1,10 @@
+{
+    "total_readings": 13,
+    "normal": 4,
+    "alerta": 4,
+    "critico": 4,
+    "emergencia": 1,
+    "max_temperature": 89,
+    "min_temperature": 34,
+    "generated_at": "2025-11-18T22:08:13"
+}
